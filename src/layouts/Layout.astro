@@ -42,6 +42,7 @@ const t = i18n.t.bind(i18n);
       <a href="/fr/" class={lang === "fr" ? "font-bold" : ""}>FR</a>
       <a href="/es/" class={lang === "es" ? "font-bold" : ""}>ES</a>
     </nav> -->
+
     <nav class="mb-6 flex items-center gap-4">
       <label for="lang-select" class="sr-only">Select language</label>
       <select
@@ -56,6 +57,28 @@ const t = i18n.t.bind(i18n);
         ))}
       </select>
     </nav>
+
+    <!-- <nav class="mb-6 flex items-center gap-4">
+      <label for="lang-select" class="sr-only">Select language</label>
+      <select
+        id="lang-select"
+        class="border border-gray-300 rounded px-2 py-1"
+        onchange="
+          const newLang = this.value;
+          // Remove current language prefix from pathname
+          const currentPath = window.location.pathname;
+          const pathWithoutLang = currentPath.replace(/^\/(en|fr|es)/, '');
+          // Redirect to selected language + remaining path
+          window.location.pathname = '/' + newLang + pathWithoutLang + window.location.search;
+        "
+      >
+        {supportedLangs.map((l) => (
+          <option value={l} selected={l === lang}>
+            {langNames[l]}
+          </option>
+        ))}
+      </select>
+    </nav> -->
 
     <nav class="flex gap-4 mb-6">
       <a href={`/${lang}/`}>{t("title")}</a>
