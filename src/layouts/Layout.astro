@@ -1,11 +1,11 @@
 ---
-import { initI18n } from '../i18n/i18n.js';
+import { initI18n } from "../i18n/i18n.js";
 
 const { lang, meta } = Astro.props;
 
-const siteUrl = Astro.site?.toString() || 'https://vesta.com';
+const siteUrl = Astro.site?.toString() || "https://vesta.com";
 const currentUrl = new URL(Astro.url.pathname, siteUrl);
-const supportedLangs = ['en', 'fr', 'es'];
+const supportedLangs = ["en", "fr", "es"];
 
 const i18n = await initI18n(lang);
 const t = i18n.t.bind(i18n);
@@ -17,31 +17,35 @@ const t = i18n.t.bind(i18n);
     <meta name="viewport" content="width=device-width, initial-scale=1" />
 
     <!-- SEO -->
-    <title>{t('meta.title')}</title>
-    <meta name="description" content={t('meta.description')}/>
+    <title>{t("meta.title")}</title>
+    <meta name="description" content={t("meta.description")} />
 
     <!-- Open Graph -->
-    <meta property="og:title" content={t('meta.og_title')} />
-    <meta property="og:description" content={t('meta.og_description')} />
+    <meta property="og:title" content={t("meta.og_title")} />
+    <meta property="og:description" content={t("meta.og_description")} />
     <meta property="og:url" content={currentUrl.href} />
     <meta property="og:type" content="website" />
 
     <!-- Alternate hreflang links for SEO -->
-    {supportedLangs.map((l) => (
-      <link
-        rel="alternate"
-        hreflang={l}
-        href={`${siteUrl}${l}/`}
-      />
-    ))}
+    {
+      supportedLangs.map((l) => (
+        <link rel="alternate" hreflang={l} href={`${siteUrl}${l}/`} />
+      ))
+    }
     <link rel="alternate" hreflang="x-default" href={`${siteUrl}en/`} />
   </head>
 
   <body class="p-4 font-sans">
     <nav class="flex gap-3 mb-6 text-lg">
-      <a href="/en/" class={lang === 'en' ? 'font-bold' : ''}>EN</a>
-      <a href="/fr/" class={lang === 'fr' ? 'font-bold' : ''}>FR</a>
-      <a href="/es/" class={lang === 'es' ? 'font-bold' : ''}>ES</a>
+      <a href="/en/" class={lang === "en" ? "font-bold" : ""}>EN</a>
+      <a href="/fr/" class={lang === "fr" ? "font-bold" : ""}>FR</a>
+      <a href="/es/" class={lang === "es" ? "font-bold" : ""}>ES</a>
+    </nav>
+
+    <nav class="flex gap-4 mb-6">
+      <a href={`/${lang}/`}>{t("title")}</a>
+      <a href={`/${lang}/about`}>{t("about.title")}</a>
+      <a href={`/${lang}/contact`}>{t("contact.title")}</a>
     </nav>
 
     <main>
