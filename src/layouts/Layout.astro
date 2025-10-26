@@ -5,7 +5,8 @@ const { lang, meta } = Astro.props;
 
 const siteUrl = Astro.site?.toString() || "https://vesta.com";
 const currentUrl = new URL(Astro.url.pathname, siteUrl);
-const supportedLangs = ["en", "fr", "es"];
+const supportedLangs = ["en", "fr", "es"] as const;
+const langNames: Record<typeof supportedLangs[number], string> = { en: 'English', fr: 'Français', es: 'Español' };
 
 const i18n = await initI18n(lang);
 const t = i18n.t.bind(i18n);
@@ -36,10 +37,24 @@ const t = i18n.t.bind(i18n);
   </head>
 
   <body class="p-4 font-sans">
-    <nav class="flex gap-3 mb-6 text-lg">
+    <!-- <nav class="flex gap-3 mb-6 text-lg">
       <a href="/en/" class={lang === "en" ? "font-bold" : ""}>EN</a>
       <a href="/fr/" class={lang === "fr" ? "font-bold" : ""}>FR</a>
       <a href="/es/" class={lang === "es" ? "font-bold" : ""}>ES</a>
+    </nav> -->
+    <nav class="mb-6 flex items-center gap-4">
+      <label for="lang-select" class="sr-only">Select language</label>
+      <select
+        id="lang-select"
+        class="border border-gray-300 rounded px-2 py-1"
+        onchange="location = this.value"
+      >
+        {supportedLangs.map((l) => (
+          <option value={`/${l}/`} selected={l === lang}>
+            {langNames[l]}
+          </option>
+        ))}
+      </select>
     </nav>
 
     <nav class="flex gap-4 mb-6">
