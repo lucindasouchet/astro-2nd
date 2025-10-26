@@ -1,4 +1,8 @@
 {
   "title": "Welcome to our site",
-  "description": "This is the English version."
+  "description": "This is the English version.",
+  "not_found": {
+    "title": "Page not found",
+    "description": "Sorry, the page you’re looking for doesn’t exist."
+  }
 }

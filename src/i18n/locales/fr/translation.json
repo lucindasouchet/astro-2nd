@@ -1,4 +1,8 @@
 {
   "title": "Bienvenue sur notre site",
-  "description": "Ceci est la version française."
+  "description": "Ceci est la version française.",
+  "not_found": {
+    "title": "Page non trouvée",
+    "description": "Désolé, la page que vous recherchez n'existe pas."
+  }
 }
