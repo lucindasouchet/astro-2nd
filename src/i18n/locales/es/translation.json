@@ -3,9 +3,29 @@
   "description": "Esta es la versión en español.",
   "meta": {
     "title": "Bienvenido a nuestro sitio",
-    "description": "Explora nuestro contenido en español.",
-    "og_title": "Bienvenido a nuestro sitio en español",
-    "og_description": "Descubre todo nuestro contenido en español."
+    "description": "Explora nuestro contenido en inglés",
+    "og_title": "Bienvenido a nuestro sitio en inglés",
+    "og_description": "Descubre todo nuestro fantástico contenido en inglés"
+  },
+  "about": {
+    "title": "Acerca de nosotros",
+    "description": "Somos una empresa global centrada en la calidad y la innovación.",
+    "meta": {
+      "title": "Acerca de nosotros – Inglés",
+      "description": "Más información sobre nuestro equipo inglés y nuestra misión.",
+      "og_title": "Acerca de nosotros",
+      "og_description": "Descubra más sobre nuestra empresa de habla inglesa."
+    }
+  },
+  "contact": {
+    "title": "Contacto",
+    "description": "Póngase en contacto con nosotros.",
+    "meta": {
+      "title": "Contáctenos – Inglés",
+      "description": "Póngase en contacto con nuestro equipo de asistencia en inglés.",
+      "og_title": "Contáctenos",
+      "og_description": "Nos encantaría saber de usted."
+    }
   },
   "not_found": {
     "title": "Página no encontrada",

@@ -1,0 +1,20 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { initI18n } from '../../i18n/i18n.js';
+import { getLocalizedPaths } from '../../i18n//helpers/utils.js';
+
+export async function getStaticPaths() {
+  return getLocalizedPaths();
+}
+
+const { lang } = Astro.props;
+const i18n = await initI18n(lang);
+const t = i18n.t.bind(i18n);
+
+// pull nested translation object
+const meta = t('about.meta', { returnObjects: true });
+---
+<Layout lang={lang} meta={meta}>
+  <h1>{t('about.title')}</h1>
+  <p>{t('about.description')}</p>
+</Layout>

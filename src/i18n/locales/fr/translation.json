@@ -3,9 +3,29 @@
   "description": "Ceci est la version française.",
   "meta": {
     "title": "Bienvenue sur notre site",
-    "description": "Découvrez notre contenu en français.",
-    "og_title": "Bienvenue sur notre site français",
-    "og_description": "Découvrez tout notre contenu en français."
+    "description": "Découvrez notre contenu en anglais.",
+    "og_title": "Bienvenue sur notre site en anglais",
+    "og_description": "Découvrez tout notre excellent contenu en anglais."
+  },
+  "about": {
+    "title": " À propos de nous",
+    "description": "Nous sommes une entreprise internationale axée sur la qualité et l'innovation.",
+    "meta": {
+      "title": "À propos de nous – Anglais ",
+      "description": "En savoir plus sur notre équipe anglaise et notre mission.",
+      "og_title": "À propos de nous",
+      "og_description": "Découvrez notre entreprise anglophone."
+    }
+  },
+  "contact": {
+    "title": "Contact",
+    "description": "Contactez-nous.",
+    "meta": {
+      "title": "Contactez-nous – Anglais",
+      "description": "Contactez notre équipe d'assistance anglophone.",
+      "og_title": "Contactez-nous",
+      "og_description": "Nous serions ravis de vous aider."
+    }
   },
   "not_found": {
     "title": "Page non trouvée",

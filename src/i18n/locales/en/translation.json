@@ -7,6 +7,26 @@
     "og_title": "Welcome to our English site",
     "og_description": "Discover all our great content in English."
   },
+  "about": {
+    "title": "About Us",
+    "description": "We are a global company focused on quality and innovation.",
+    "meta": {
+      "title": "About Us – English",
+      "description": "Learn more about our English team and mission.",
+      "og_title": "About Us",
+      "og_description": "Discover more about our English-speaking company."
+    }
+  },
+  "contact": {
+    "title": "Contact",
+    "description": "Get in touch with us.",
+    "meta": {
+      "title": "Contact Us – English",
+      "description": "Reach our English support team.",
+      "og_title": "Contact Us",
+      "og_description": "We'd love to hear from you."
+    }
+  },
   "not_found": {
     "title": "Page not found",
     "description": "Sorry, the page you’re looking for doesn’t exist."
