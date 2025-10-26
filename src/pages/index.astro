@@ -1,11 +1,14 @@
 ---
-import Welcome from '../components/Welcome.astro';
 import Layout from '../layouts/Layout.astro';
+import { initI18n } from '../i18n/i18n.js';
 
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+const lang = 'en';
+const i18n = await initI18n(lang);
+const t = i18n.t.bind(i18n);
 ---
-
-<Layout>
-	<Welcome />
+<Layout lang={lang}>
+  <Fragment slot="title">{t('title')}</Fragment>
+  <h1>{t('title')}</h1>
+  <p>{t('description')}</p>
 </Layout>
+
