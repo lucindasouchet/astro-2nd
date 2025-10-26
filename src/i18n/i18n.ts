@@ -12,7 +12,7 @@ export async function initI18n(lang = 'en') {
       lng: lang,
       fallbackLng: 'en',
       backend: {
-        loadPath: path.resolve(__dirname, './locales/{{lng}}/translation.json'),
+        loadPath: path.resolve(__dirname, './locales/{{lng}}/{{ns}}.json'),
       },
       interpolation: {
         escapeValue: false,
