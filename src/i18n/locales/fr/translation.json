@@ -1,6 +1,12 @@
 {
   "title": "Bienvenue sur notre site",
   "description": "Ceci est la version française.",
+  "meta": {
+    "title": "Bienvenue sur notre site",
+    "description": "Découvrez notre contenu en français.",
+    "og_title": "Bienvenue sur notre site français",
+    "og_description": "Découvrez tout notre contenu en français."
+  },
   "not_found": {
     "title": "Page non trouvée",
     "description": "Désolé, la page que vous recherchez n'existe pas."
