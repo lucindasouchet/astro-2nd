@@ -6,7 +6,7 @@ export default defineConfig({
   vite: {
     plugins: [tailwindcss()],
   },
-  // middleware: ['./src/middleware/i18n.ts'],
   output: 'static', // enable SSG
-  site: 'https://vesta.com', // replace with your site URL
+  site: 'https://vesta.com', // replace with your site URL  - optional
+  middleware: ['./src/middleware/middleware.ts'],
 });

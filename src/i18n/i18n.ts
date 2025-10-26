@@ -22,6 +22,9 @@
 //   return i18next;
 // }
 
+
+// Dynamic translations works during build: Uses embedded JSON imports
+// Embeds all translations directly into the bundle, so Astro’s static build can pre-render everything
 import i18next from 'i18next';
 import en from './locales/en/translation.json';
 import fr from './locales/fr/translation.json';
