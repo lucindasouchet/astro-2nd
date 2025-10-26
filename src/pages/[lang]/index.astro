@@ -1,8 +1,18 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import { initI18n } from '../../i18n/i18n.js';
- 
-const lang = 'en';
+
+export async function getStaticPaths() {
+  // Define which locales to build
+  const languages = ['en', 'fr', 'es'];
+
+  return languages.map((lang) => ({
+    params: { lang },
+    props: { lang },
+  }));
+}
+
+const { lang } = Astro.props;
 const i18n = await initI18n(lang);
 const t = i18n.t.bind(i18n);
 ---
@@ -11,4 +21,3 @@ const t = i18n.t.bind(i18n);
   <h1>{t('title')}</h1>
   <p>{t('description')}</p>
 </Layout>
-
